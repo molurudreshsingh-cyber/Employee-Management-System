@@ -1,0 +1,13 @@
+# Eclipse
+bin/
+.settings/
+
+# Java
+*.class
+
+# Logs
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
